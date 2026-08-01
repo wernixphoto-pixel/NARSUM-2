@@ -1,1 +1,1 @@
-# NARSUM-2
+# LT-Logo
